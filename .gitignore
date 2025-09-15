@@ -1,0 +1,15 @@
+# Entorno virtual
+venv/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de editor (opcional)
+*.swp
+*.swo
+*.idea/
+*.vscode/
+
+# Modelos grandes si no querés subirlos
+# *.pt    <- comentar si vas a subir yolov8n.pt

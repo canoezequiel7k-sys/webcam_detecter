@@ -1,0 +1,21 @@
+obj_detector/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── assets/
+│   └── diagram.png
+├── captures/
+├── data/             
+│   ├── images/
+│   │   ├── train/
+│   │   └── val/
+│   └── labels/
+│       ├── train/
+│       └── val/
+└── src/
+    ├── __init__.py
+    ├── config.py
+    ├── detector.py
+    ├── visualizer.py
+    ├── saver.py
+    └── app.py
