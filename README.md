@@ -1,6 +1,6 @@
 # Webcam Object Detector - YOLOv8
 
-Proyecto en Python para **detección de objetos en tiempo real** usando la webcam.
+Proyecto en Python para **detección de objetos en tiempo real** usando la webcam
 
 ## Descripción
 
